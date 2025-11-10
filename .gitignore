@@ -1,0 +1,17 @@
+# Python\n__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+
+# Jupyter\n.ipynb_checkpoints/
+
+# Data\ndata/raw/*.csv
+data/processed/*.csv
+
+# Model artifacts\nmodels/
+
+# OS files\n.DS_Store
+Thumbs.db
